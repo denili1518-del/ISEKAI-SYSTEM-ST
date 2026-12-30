@@ -1,21 +1,44 @@
-# ✦ ISEKAI SYSTEM by DENI
-## SillyTavern Edition · 0.1.1 alpha
-**Экспериментальная сборка для тестирования / Closed Alpha.** Репозиторий открыт для удобной установки; сборка ещё не считается стабильным релизом. Основа: ISEKAI SYSTEM 1.0.2 для Tavo/Glaze. Не заменяет Tavo-версию.
-Автор: DENI · https://t.me/deniloveai
+![ISEKAI SYSTEM by DENI • SillyTavern Edition](docs/isekai.jpg)
 
-### Установка по ссылке (рекомендуемый способ)
-1. Откройте SillyTavern и раздел **Extensions → Install extension**.
-2. Вставьте URL: `https://github.com/denili1518-del/ISEKAI-SYSTEM-ST`
-3. Подтвердите установку. Если приложение попросит обновить страницу, обновите её.
-4. Откройте отдельный тестовый чат, нажмите фиолетовую звезду ISEKAI и выберите язык.
-5. В настройках ИИ выберите «Модель чата», проверьте подключение и ручное сканирование.
-6. Обновления: в **Extensions → Manage extensions** найдите ISEKAI SYSTEM · DENI и проверьте доступность новой версии.
+<p align="center"><b>0.1.1 · Закрытое тестирование</b>　✦　<a href="#english-quick-start">English</a>　✦　<a href="https://t.me/deniloveai">Telegram</a></p>
 
-Для первой альфы используйте тестовые чаты без личных данных. Владельцам хостинга может потребоваться разрешить установку сторонних расширений.
+## ✦ Что осталось за пределами последней сцены?
+
+Кому ты обещала помочь три главы назад? Кто уже знает твой секрет? И что случилось в городе, пока ты была в дороге?
+
+Я создала **ISEKAI SYSTEM**, чтобы в длинных ролевых было проще следить за такими деталями. Расширение анализирует переписку с помощью выбранной модели. Играть можно и в фэнтези, и в современном сеттинге.
+
+| Раздел | Что там можно делать |
+| --- | --- |
+| ✧ Судьба и задания | Вспомнить важные решения, общие цели и незаконченные дела |
+| ♡ Отношения | Проследить, как меняются доверие и уважение персонажей |
+| ☽ Живой мир | Предложить события за кадром и выбрать, что вплести в сюжет |
+| ✦ Астра | Обсудить историю в отдельном чате |
+| ☼ Таро | Вытянуть карту из колоды 22 старших арканов |
+
+## Установка в SillyTavern
+
+Открой **Extensions → Install extension** и вставь эту ссылку. Её можно скопировать кнопкой справа.
+
+```text
+https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
+```
+
+1. Подтверди установку и обнови страницу.
+2. Открой тестовый чат и нажми фиолетовую звезду в правом нижнем углу.
+3. Выбери язык. В настройках ИИ выбери **«Модель чата»** и проверь подключение.
+4. Попробуй ручное сканирование. Для длинной истории сначала посмотри, сколько запросов потребуется.
+
+> **Перед первой игрой** возьми чат без личных данных. Анализ отправляет фрагменты истории выбранной модели и расходует токены. Мир хранится в браузере. Перед очисткой данных сайта экспортируй его в настройках ISEKAI.
+
+**Обновление** · Extensions → Manage extensions → ISEKAI SYSTEM · DENI
+
+<details>
+<summary><b>Ручная установка из ZIP</b></summary>
 
 ### Установка (вручную)
 1. Сделайте резервную копию важных чатов SillyTavern и остановите сервер.
-2. Распакуйте архив. Внутри находится папка `ISEKAI-SYSTEM`.
+2. Распакуйте архив. Переименуйте папку с manifest.json в `ISEKAI-SYSTEM`.
 3. Поместите **папку целиком** в один из каталогов:
    - Только для своего аккаунта: `SillyTavern/data/<ваш_пользователь>/extensions/ISEKAI-SYSTEM/`
    - Для всех аккаунтов: `SillyTavern/public/scripts/extensions/third-party/ISEKAI-SYSTEM/`
@@ -26,6 +49,13 @@
 7. Выполните ручное сканирование сообщений. Автосканирование включайте после проверки ручного, поскольку каждый запрос использует токены выбранного API.
 
 Архив не предназначен для загрузки как TPG, карточка или пресет. Встроенный пункт «Install extension» принимает URL Git-репозитория, а не ZIP. Для хостинга без доступа к файловой системе используйте установку по GitHub-ссылке выше, если хостинг это разрешает, или обратитесь к администратору. Если папка не обнаруживается, уточните у владельца установки путь расширений. Документация: https://docs.sillytavern.app/for-contributors/writing-extensions/
+
+
+
+</details>
+
+<details>
+<summary><b>Для тестировщиков · возможности, ограничения и удаление</b></summary>
 
 ### Что перенесено
 - Оригинальный Astral Arcane интерфейс, обучение, русский и английский языки, темы, анимации, Таро и гороскоп.
@@ -47,6 +77,9 @@
 Отключите ISEKAI в Manage extensions и перезагрузите страницу. При ручном удалении сначала экспортируйте миры, остановите сервер, затем удалите папку ISEKAI-SYSTEM и запустите снова. Локальные сохранения намеренно не стираются при удалении папки.
 
 ***
+
+
+</details>
 
 ## English quick start
 Closed alpha for SillyTavern. In Extensions → Install extension, enter `https://github.com/denili1518-del/ISEKAI-SYSTEM-ST` and reload if prompted. For manual installation, extract the ISEKAI-SYSTEM folder into `SillyTavern/data/<user-handle>/extensions/` or the global `SillyTavern/public/scripts/extensions/third-party/` directory, restart ST, enable the extension in Manage extensions, open a disposable test chat and click the purple star. Select Chat model in ISEKAI AI settings and test the connection before scanning. This is a separate build, not a TPG. Local browser saves are per chat and do not sync between devices; export backups. Extra API keys are session-only. The adapter has been unit-tested with a mock ST context, not a live ST instance. World Info, streaming, groups, custom APIs and UI compatibility require tester verification. Don't use private chats during the alpha. Report the ST version, browser/device, model/API type, steps and sanitized screenshots to DENI.
