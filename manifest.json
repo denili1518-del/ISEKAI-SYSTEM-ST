@@ -1,0 +1,15 @@
+{
+  "display_name": "ISEKAI SYSTEM · DENI",
+  "loading_order": 120,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "DENI",
+  "version": "0.1.0",
+  "homePage": "https://t.me/deniloveai",
+  "generate_interceptor": "deniIsekaiIntercept",
+  "hooks": {
+    "disable": "onDisable",
+    "delete": "onDelete"
+  }
+}
