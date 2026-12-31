@@ -5,7 +5,7 @@ function status(msg){
  if(menu)menu.textContent=msg||'✦ '+label;
 }
 function report(code){
- const text='ISEKAI 1.0.3 · '+code;
+ const text='ISEKAI 1.0.4 · '+code;
  status(text);
  globalThis.toastr?.error?.(text);
 }
@@ -154,8 +154,8 @@ function start(){
    retry=setTimeout(start,Math.min(4000,250*2**attempt));
    return;
   }
-  console.error('ISEKAI SYSTEM 1.0.3',error);
-  status('ISEKAI 1.0.3 · '+lastFailure);
+  console.error('ISEKAI SYSTEM 1.0.4',error);
+  status('ISEKAI 1.0.4 · '+lastFailure);
   globalThis.toastr?.error?.(ru?'ISEKAI SYSTEM не запустилась. Повтори запуск в настройках расширений.':'ISEKAI SYSTEM failed to start. Retry in Extensions.');
  }).finally(()=>{pending=null});
  return pending;
