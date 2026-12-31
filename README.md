@@ -1,6 +1,6 @@
 ![ISEKAI SYSTEM by DENI • SillyTavern Edition](docs/isekai.jpg)
 
-<p align="center"><b>0.1.1 · Закрытое тестирование</b>　✦　<a href="#english-quick-start">English</a>　✦　<a href="https://t.me/deniloveai">Telegram</a></p>
+<p align="center"><b>SillyTavern · 1.0.0</b>　✦　<a href="#english-quick-start">English</a>　✦　<a href="https://t.me/deniloveai">Telegram</a></p>
 
 ## ✦ Что осталось за пределами последней сцены?
 
@@ -25,7 +25,7 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
 ```
 
 1. Подтверди установку и обнови страницу.
-2. Открой тестовый чат и нажми фиолетовую звезду в правом нижнем углу.
+2. Открой чат с персонажем и нажми фиолетовую звезду в правом нижнем углу.
 3. Выбери язык. В настройках ИИ выбери **«Модель чата»** и проверь подключение.
 4. Попробуй ручное сканирование. Для длинной истории сначала посмотри, сколько запросов потребуется.
 
@@ -43,8 +43,8 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
    - Только для своего аккаунта: `SillyTavern/data/<ваш_пользователь>/extensions/ISEKAI-SYSTEM/`
    - Для всех аккаунтов: `SillyTavern/public/scripts/extensions/third-party/ISEKAI-SYSTEM/`
    В обычной одиночной установке имя пользователя часто `default-user`. Проверьте фактический каталог. Внутри конечной папки должны лежать непосредственно `manifest.json`, `index.js`, `bridge.js`, `core.js` и `styles.js`. Не создавайте дополнительный вложенный уровень.
-4. Запустите SillyTavern, обновите страницу и откройте «Extensions» → «Manage extensions». Проверьте, что ISEKAI SYSTEM · DENI (0.1.1) включён.
-5. Откройте **любой отдельный тестовый чат** с персонажем. В правой нижней части экрана появится фиолетовая звезда. Нажмите её.
+4. Запустите SillyTavern, обновите страницу и откройте «Extensions» → «Manage extensions». Проверьте, что ISEKAI SYSTEM · DENI (1.0.0) включён.
+5. Откройте **чат** с персонажем. В правой нижней части экрана появится фиолетовая звезда. Нажмите её.
 6. Выберите язык, пройдите/пропустите обучение. В настройках ИИ выберите «Модель чата», выполните тест подключения. Используется уже настроенный в SillyTavern API; если его нет, сначала подключите модель в самом SillyTavern.
 7. Выполните ручное сканирование сообщений. Автосканирование включайте после проверки ручного, поскольку каждый запрос использует токены выбранного API.
 
@@ -55,7 +55,7 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
 </details>
 
 <details>
-<summary><b>Для тестировщиков · возможности, ограничения и удаление</b></summary>
+<summary><b>Возможности, хранение данных и удаление</b></summary>
 
 ### Что перенесено
 - Оригинальный Astral Arcane интерфейс, обучение, русский и английский языки, темы, анимации, Таро и гороскоп.
@@ -63,12 +63,11 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
 - Новый мост на SillyTavern: чтение чата, карточки, персоны, доступного активного World Info; запросы к выбранной модели через generateRaw; скрытое влияние через setExtensionPrompt.
 - Локальное раздельное состояние на каждый чат, отдельное пространство для каждого аккаунта, резервирование/экспорт мира из настроек.
 
-### Важно перед тестом
-- Это первая адаптация, а не полностью проверенный релиз. Синтаксис JS и тесты моста на имитированном контексте прошли; реальный SillyTavern, браузерный интерфейс, различные API, потоки генерации, групповые чаты и связки расширений ещё нужно проверить.
-- Данные мира хранятся локально в браузере (не на сервере и не синхронизируются между устройствами). Очистка данных сайта может их удалить. Экспортируйте архивы из настроек ISEKAI. Переименование чата/аватара также может создать новый идентификатор мира; пока не переименовывайте тестовый чат.
-- Не отправляйте новую реплику, пока идёт сканирование или запрос к Астре. У встроенной модели и ролевой генерации один провайдер; поведение при одновременных запросах ещё тестируется.
-- Записи ISEKAI и части чата, персонажа, персоны и активного World Info передаются выбранной модели для анализа. Используйте тестовые чаты без личных данных.
-- Отдельный OpenAI-совместимый API сохранён из исходного плагина, но в браузере сторонний сервер может отказать из-за CORS. Для первого теста используйте «Модель чата». Введённые отдельно ключи действуют только до перезагрузки страницы, не сохраняются на диск.
+### Сохранения и подключение
+- Данные мира хранятся локально в браузере (не на сервере и не синхронизируются между устройствами). Очистка данных сайта может их удалить. Экспортируйте архивы из настроек ISEKAI. Переименование чата/аватара также может создать новый идентификатор мира.
+- Не отправляйте новую реплику, пока идёт сканирование или запрос к Астре. У встроенной модели и ролевой генерации один провайдер.
+- Записи ISEKAI и части чата, персонажа, персоны и активного World Info передаются выбранной модели для анализа. Не включайте личные данные в запросы.
+- Отдельный OpenAI-совместимый API сохранён из исходного плагина, но в браузере сторонний сервер может отказать из-за CORS. Для начала используйте «Модель чата». Введённые отдельно ключи действуют только до перезагрузки страницы, не сохраняются на диск.
 - Активный World Info читается через dry run, если доступен в версии ST; неактивные записи лорбуков намеренно не выгружаются. В случае недоступности метода сохраняются лишь имена связанных книг.
 - Влияние системы не гарантирует, что модель всё исполнит; скрытые подсказки добавляются как системные инструкции, без записи в видимую историю.
 - Для диагностики: версия SillyTavern, устройство/браузер, тип API и модель, открытый модуль, шаги воспроизведения, скриншот без персональных данных, ошибки консоли без ключей и приватного текста.
@@ -76,10 +75,15 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
 ### Отключение / удаление
 Отключите ISEKAI в Manage extensions и перезагрузите страницу. При ручном удалении сначала экспортируйте миры, остановите сервер, затем удалите папку ISEKAI-SYSTEM и запустите снова. Локальные сохранения намеренно не стираются при удалении папки.
 
-***
 
 
 </details>
 
 ## English quick start
-Closed alpha for SillyTavern. In Extensions → Install extension, enter `https://github.com/denili1518-del/ISEKAI-SYSTEM-ST` and reload if prompted. For manual installation, extract the ISEKAI-SYSTEM folder into `SillyTavern/data/<user-handle>/extensions/` or the global `SillyTavern/public/scripts/extensions/third-party/` directory, restart ST, enable the extension in Manage extensions, open a disposable test chat and click the purple star. Select Chat model in ISEKAI AI settings and test the connection before scanning. This is a separate build, not a TPG. Local browser saves are per chat and do not sync between devices; export backups. Extra API keys are session-only. The adapter has been unit-tested with a mock ST context, not a live ST instance. World Info, streaming, groups, custom APIs and UI compatibility require tester verification. Don't use private chats during the alpha. Report the ST version, browser/device, model/API type, steps and sanitized screenshots to DENI.
+
+In **Extensions → Install extension**, paste `https://github.com/denili1518-del/ISEKAI-SYSTEM-ST`. Reload if prompted. Open a character chat, tap the purple star, choose your language and select **Chat model** in AI settings.
+
+Scanning sends story context to your chosen provider and uses tokens. Keep personal information out of requests. Worlds are saved in this browser. Export them before clearing site data or switching devices. Separate API keys last only for the current session.
+
+[Telegram · DENI](https://t.me/deniloveai)
+

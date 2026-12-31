@@ -5,7 +5,7 @@
   "optional": [],
   "js": "index.js",
   "author": "DENI",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "homePage": "https://t.me/deniloveai",
   "generate_interceptor": "deniIsekaiIntercept",
   "hooks": {

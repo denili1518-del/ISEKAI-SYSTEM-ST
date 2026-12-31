@@ -37,7 +37,7 @@ async function start(){
    shadow.append(css);
    app={host,bridge,lifecycle,core};
    globalThis.deniIsekaiIntercept=(...args)=>bridge.intercept(...args);
-   console.info('ISEKAI SYSTEM by DENI | SillyTavern 0.1.1 alpha');
+   console.info('ISEKAI SYSTEM by DENI | SillyTavern 1.0.0');
   }catch(e){bridge.dispose();lifecycle.dispose();host.remove();throw e}
  }catch(error){
   console.error('ISEKAI SYSTEM could not start',error);
