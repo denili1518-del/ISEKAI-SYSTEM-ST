@@ -1,6 +1,6 @@
 ![ISEKAI SYSTEM by DENI • SillyTavern Edition](docs/isekai.jpg)
 
-<p align="center"><b>SillyTavern · 1.0.1</b>　✦　<a href="#english-quick-start">English</a>　✦　<a href="https://t.me/deniloveai">Telegram</a></p>
+<p align="center"><b>SillyTavern · 1.0.2</b>　✦　<a href="#english-quick-start">English</a>　✦　<a href="https://t.me/deniloveai">Telegram</a></p>
 
 ## ✦ Что осталось за пределами последней сцены?
 
@@ -43,8 +43,8 @@ https://github.com/denili1518-del/ISEKAI-SYSTEM-ST
 3. Поместите **папку целиком** в один из каталогов:
    - Только для своего аккаунта: `SillyTavern/data/<ваш_пользователь>/extensions/ISEKAI-SYSTEM/`
    - Для всех аккаунтов: `SillyTavern/public/scripts/extensions/third-party/ISEKAI-SYSTEM/`
-   В обычной одиночной установке имя пользователя часто `default-user`. Проверьте фактический каталог. Внутри конечной папки должны лежать непосредственно `manifest.json`, `index.js`, `bridge.js`, `core.js` и `styles.js`. Не создавайте дополнительный вложенный уровень.
-4. Запустите SillyTavern, обновите страницу и откройте «Extensions» → «Manage extensions». Проверьте, что ISEKAI SYSTEM · DENI (1.0.1) включён.
+   В обычной одиночной установке имя пользователя часто `default-user`. Проверьте фактический каталог. Внутри конечной папки должны лежать непосредственно `manifest.json`, `index.js`, `bridge.js`, `core.js` и `styles.js`, а также папка `cards`. Не создавайте дополнительный вложенный уровень.
+4. Запустите SillyTavern, обновите страницу и откройте «Extensions» → «Manage extensions». Проверьте, что ISEKAI SYSTEM · DENI (1.0.2) включён.
 5. Откройте **чат** с персонажем. В правой нижней части экрана появится фиолетовая звезда. Нажмите её.
 6. Выберите язык, пройдите/пропустите обучение. В настройках ИИ выберите «Модель чата», выполните тест подключения. Используется уже настроенный в SillyTavern API; если его нет, сначала подключите модель в самом SillyTavern.
 7. Выполните ручное сканирование сообщений. Автосканирование включайте после проверки ручного, поскольку каждый запрос использует токены выбранного API.
